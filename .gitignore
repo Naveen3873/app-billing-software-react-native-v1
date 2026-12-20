@@ -1,0 +1,58 @@
+# ---------------------------------------------------------------
+# SECRETS - never commit these
+# ---------------------------------------------------------------
+# Owner's activation private key (anyone holding it can activate any phone)
+tools/keys/
+# Release signing key and its passwords
+*.keystore
+*.jks
+*.p12
+keystore.properties
+# The standard React Native debug key is public and needed for debug builds
+!android/app/debug.keystore
+# Environment files
+.env
+.env.*
+!.env.example
+
+# ---------------------------------------------------------------
+# Dependencies (restore with: npm install)
+# ---------------------------------------------------------------
+node_modules/
+
+# ---------------------------------------------------------------
+# Android / Gradle build output and machine-specific files
+# ---------------------------------------------------------------
+build/
+.gradle/
+.cxx/
+.kotlin/
+local.properties
+*.apk
+*.aab
+*.iml
+*.hprof
+
+# ---------------------------------------------------------------
+# Generated bundles, caches, logs, test output
+# ---------------------------------------------------------------
+*.jsbundle
+*.bundle
+.metro-health-check*
+coverage/
+*.tsbuildinfo
+*.log
+
+# Sales data exported from the app
+Kandha_Covering_Sales*.xlsx
+# Temporary files created by Microsoft Office
+~$*
+
+# ---------------------------------------------------------------
+# Editor and operating system files
+# ---------------------------------------------------------------
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
